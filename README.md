@@ -1,7 +1,9 @@
 # Data Structure Optimization for HPC, Linked List vs. Array (Python)
 
 **Author:** Bilal Khalid
+
 **Course:** MSCS-532-B01: Algorithms & Data Structures
+
 **Assignment:** Optimization Technique and Implementation Project Report
 
 ## Overview
